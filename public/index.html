@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico" />
+    <title><%= htmlWebpackPlugin.options.title %></title>
+    <script
+      type="text/javascript"
+      src="https://webapi.amap.com/maps?v=2.0&key=a215200d17650abc65a5550255222d8c"
+    ></script>
+    <script src="//webapi.amap.com/ui/1.1/main.js"></script>
+  </head>
+
+  <body>
+    <noscript>
+      <strong
+        >We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work
+        properly without JavaScript enabled. Please enable it to
+        continue.</strong
+      >
+    </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+  </body>
+</html>
+<style>
+  html {
+    margin: 0;
+    height: 100%;
+    background-color: var(--white);
+    color: var(--mint-dark);
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  body {
+    height: 100%;
+    margin: 0;
+  }
+</style>

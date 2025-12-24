@@ -1,0 +1,59 @@
+/* 配色方案 */
+:root {
+  --mint-light: #00bfa5;
+  --mint: #00a189;
+  --mint-dark: #004d40;
+  --mint-grey: #39796b;
+  --white: #e6f5ea;
+  --grey: #bdccc1;
+}
+
+/* 按钮 */
+/* 浅色按钮 */
+.button-light {
+  background-color: var(--white);
+  color: var(--mint-dark);
+  text-align: center;
+  vertical-align: middle;
+  border: 0.25rem solid var(--white);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.button-light:hover {
+  background-color: var(--mint-light);
+  color: var(--white);
+}
+/* 一般按钮 */
+.button {
+  background-color: var(--mint);
+  color: var(--white);
+  text-align: center;
+  vertical-align: middle;
+  border: 0.25rem solid var(--mint);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.button:hover {
+  background-color: var(--mint-light);
+  color: var(--white);
+}
+/* 深色按钮 */
+.button-dark {
+  background-color: var(--mint-dark);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.button-dark:hover {
+  background-color: var(--mint-grey);
+}
